@@ -29,6 +29,9 @@
 > I'm currently focused on building practical projects with Python and Cloudflare Workers.
 > I enjoy understanding how things work behind the scenes, writing cleaner code, and improving step by step every day.
 > My goal: **become a strong developer by building real things.**
+>
+> 🎬 By day I'm a video editor (DaVinci Resolve) and scriptwriter.
+> ⚡ By night I build the tools I wish existed — for Windows, macOS, and the web.
 
 ---
 
@@ -78,10 +81,10 @@
 </td>
 <td width="50%">
 
-### 🌐 [nahan](https://github.com/erpycode/nahan)
-> Secure network gateway on Cloudflare Workers
+### 🤖 [ai-hub](https://github.com/erpycode/ai-hub)
+> راهنمای جامع ابزارهای هوش مصنوعی — AI tools directory
 
-`⭐ 14` · `🍴 4` · ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+`⭐ 22` · `🍴 8` · ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 </td>
 </tr>
