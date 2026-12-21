@@ -16,10 +16,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Update all stats
+          env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 << 'PYEOF'
           import urllib.request
           import json
+          import os
           import re
 
           OWNER = "erpycode"
@@ -27,13 +30,17 @@ jobs:
               "nahan-installer",
               "cloudflare-request-calc",
               "ip-extractor",
-              "nahan",
+              "ai-hub",
               "Password_Generator",
               "StyleFlow-Barbershop"
           ]
 
           def fetch(url):
-              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              headers = {"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"}
+              token = os.environ.get("GITHUB_TOKEN")
+              if token:
+                  headers["Authorization"] = f"Bearer {token}"
+              req = urllib.request.Request(url, headers=headers)
               with urllib.request.urlopen(req) as resp:
                   return json.loads(resp.read())
 
